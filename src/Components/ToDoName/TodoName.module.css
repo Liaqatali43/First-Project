@@ -1,0 +1,15 @@
+.container{
+  height: 117px;
+  text-align: left;
+  padding: 25px ;
+  
+}
+
+.heading{
+  font-weight: 600;
+  
+}
+.msgPara{
+  color: rgba(0, 0, 0, 0.5);
+
+}
