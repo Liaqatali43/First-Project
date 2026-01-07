@@ -4,14 +4,11 @@
   justify-content: center;
   height: 104px;
   background-color: #F8FAFC;
- 
-  
 }
 
 .inp{
   width: 77%;
   height:56px;
- 
   padding: 20px;
   border-top-left-radius: 4px;
   border-bottom-left-radius: 4px;
@@ -26,7 +23,6 @@
   font-size: large;
   background-color:  blue;
   border:0;
-  
   color: #fff;
   font-weight: 800;
   font-size: medium;

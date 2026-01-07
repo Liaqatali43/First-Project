@@ -4,7 +4,7 @@ import style from "./Footer.module.css";
 const Footer = () => {
   return (
     <div className={style.container}>
-      <p className={style.footer}>5 ITEMS LEFT</p>
+      <p className={style.footer}>4 ITEMS LEFT</p>
     </div>
   );
 };

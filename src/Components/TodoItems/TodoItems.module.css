@@ -1,26 +1,25 @@
-.container{
-  width: 100%;
-}
+  .container{
+    width: 100%;
+  }
 
-.list1{
-   display: flex;
-   justify-content: space-between;
-   align-items: center;
-   
-   height:50px;
-   border : 0.1px solid rgba(0, 0, 0, 0.1);
-   padding: 30px;
-}
+  .lists{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height:50px;
+    border : 0.1px solid rgba(0, 0, 0, 0.1);
+    padding: 30px 42px;
+  }
 
-.list1:hover{
-  background-color: #F8FAFC;;
-}
+  .list1:hover{
+    background-color: #F8FAFC;;
+  }
 
-.deleteBtn{
-  color: rgba(0, 0, 0, 0.2);
-  cursor: pointer;
-}
+  .deleteBtn{
+    color: rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+  }
 
-.deleteBtn:hover{
-  color: red;
-}
+  .deleteBtn:hover{
+    color: red;
+  }

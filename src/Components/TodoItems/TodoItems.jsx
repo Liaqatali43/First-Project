@@ -6,7 +6,7 @@ const TodoItems = ({ items, handleDelete, index }) => {
     <div className={style.container}>
       {items.map((item) => {
         return (
-          <li className={style.list1}>
+          <li className={style.lists}>
             <p key={index}>{item}</p>
             <div className={style.deletCon} key={index}>
               <FaTrash

@@ -7,7 +7,13 @@ import TodoItems from "./Components/TodoItems/TodoItems";
 import TodoName from "./Components/ToDoName/TodoName";
 
 function App() {
-  const [ItemName, setItemName] = useState([]);
+  const initialItem = [
+    "Buy groceries for dinner",
+    "Finish the quarterly report",
+    "Call mom for her birthday",
+    "Reserch new productivity tools for the team meeting next Tuesday",
+  ];
+  const [ItemName, setItemName] = useState(initialItem);
 
   const handleNewItem = (newItem) => {
     setItemName([...ItemName, newItem]);
