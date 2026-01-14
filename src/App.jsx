@@ -15,14 +15,18 @@ function App() {
   ];
   const [ItemName, setItemName] = useState(initialItem);
 
+  const [itamCount, setItemCount] = useState(4);
+
   const handleNewItem = (newItem) => {
     setItemName([...ItemName, newItem]);
+    setItemCount((prev) => prev + 1);
   };
 
   const handleDelete = (todoItemDelete) => {
     console.log(`this ${todoItemDelete} is deleted`);
     const newDeleteItem = ItemName.filter((item) => item !== todoItemDelete);
     setItemName(newDeleteItem);
+    setItemCount((prev) => prev - 1);
   };
 
   return (
@@ -30,7 +34,7 @@ function App() {
       <TodoName />
       <AddTodo items={handleNewItem} />
       <TodoItems items={ItemName} handleDelete={handleDelete} />
-      <Footer />
+      <Footer counter={itamCount} />
     </div>
   );
 }
